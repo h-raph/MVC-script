@@ -1,4 +1,3 @@
-**==========================================================**
 # MAC
 
 ## Pour pouvoir utiliser le script n'importe où
@@ -27,7 +26,6 @@ code ~/bin/MVC
 ## Ouvrir le dossier dans Finder
 open ~/bin (dans le terminal Mac pas celui de VSC)
 
-**==========================================================**
 # WINDOWS (Git Bash)
 
 ## Prérequis
